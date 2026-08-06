@@ -203,7 +203,7 @@ The primary objective of this repository is to document my progress throughout t
 
 # 👩‍💻 Author
 
-**Dasari Srividya**
+**Gamidi Lokaditya**
 
 🎓 Final-Year Computer Science Student
 
