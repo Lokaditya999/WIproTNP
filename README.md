@@ -207,14 +207,12 @@ The primary objective of this repository is to document my progress throughout t
 
 🎓 Final-Year Computer Science Student
 
-💡 Interested in Java Development, Cybersecurity, and Software Engineering
+💡 Interested in Java Development, Software Enginnering
 
 ---
 
 <div align="center">
 
-### ⭐ If you find this repository helpful, don't forget to Star ⭐ it!
 
-**Happy Coding! 🚀**
 
 </div>
